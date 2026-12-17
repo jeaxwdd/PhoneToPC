@@ -1,0 +1,624 @@
+@en|English|en
+Your phone films. Your PC thinks. The answer is back on the phone's screen in about a tenth of a second.
+PhoneToPC sends the camera picture of an Android phone to your Windows PC. The PC finds vehicles, people and animals, reads number plates and road signs, and draws all of it on the phone, live. It is free and open source.
+Download for Windows
+Download for Android
+See it work
+Warns you early|The box turns red when someone or something is close in front of you.
+Reads number plates|Turkey and 41 European countries. Each plate is saved on your PC.
+Reads road signs|Signs from Turkey, Europe and the USA, with the current speed limit.
+Keeps track of a crowd|Everyone gets a box of their own, and it stays on them.
+Spots animals|Ten kinds, from cats and dogs to horses, cows and bears.
+Shows its work|The PC window shows counts, speed and delay live.
+What it does
+Vehicles, people and animals|Cars, buses, trucks, motorcycles, bicycles, people and animals. The boxes stay in place even when the phone shakes.
+Distance and speed|An estimate for every vehicle, and whether it is moving or stopped.
+Warnings|For a car that is too close or brakes, and for a person or an animal in front of you.
+People analysis|Body lines, face outline and hands, what someone holds and wears. It does not recognise who somebody is.
+Traffic lights and aircraft|Red, yellow or green, and airplane or helicopter.
+Night mode|More light in the dark, and a brighter picture.
+Video|Records 1080p to the gallery with the boxes drawn in.
+Works away from home|Over mobile data too. You type a code once, after that it connects by itself.
+Little data|About 0.3 GB an hour for a still scene, 0.6 to 0.8 GB for a street.
+Shuts down your PC|From your phone, with a password you set on the PC.
+How it works
+The phone sends compressed video straight to your PC. The PC's graphics card runs the AI models and sends back only the positions and names. The phone then draws the boxes on the live picture.
+Install
+On your PC
+Download and open `PhoneToPC-Setup.exe`, then press Install. No administrator rights needed.
+If Windows shows a warning, choose More info, then Run anyway. The file has no paid certificate.
+Open PhoneToPC. It shows a code of 8 characters.
+On your phone
+Download and open `PhoneToPC.apk`. If Android asks, allow the install.
+Allow the camera. Location is optional and makes speeds more accurate.
+Type the code from your PC and connect. You only do this once.
+Requirements
+PC|Windows 10 or 11, 64-bit
+Graphics|A DirectX 12 card for a smooth picture; slower without one
+Phone|Android 8 or later
+Network|The same Wi-Fi, or internet on both
+Privacy and safety
+The video goes straight from your phone to your PC, encrypted with AES-256. There is no account and no video server.
+To find each other, the two devices exchange a short encrypted message through ntfy.sh and ask a public STUN server for their address.
+Plates stay on your PC. They are personal data, so follow the law where you live. You can have them deleted every 48 hours.
+PhoneToPC is an aid, not a safety system. Distances and speeds are estimates and it can miss things. Do not use the phone while you drive.
+Questions
+Does the code change?|No. It stays the same until you change it on the PC.
+It says the network blocked the connection.|Some mobile networks do not allow direct connections. Try another network or the same Wi-Fi.
+Is there an iPhone version?|Not yet.
+Build from source
+You need Python 3.12. Download `models.zip` from the newest release and unpack it into `server/`. The technical guide explains the Android app, the tests and all options.
+Licence and credits
+PhoneToPC is free software under the GNU AGPL-3.0. You may use, change and share it; if you publish a changed version, you must publish its source code too. Models, libraries and pictures by others:
+@tr|Türkçe|tr
+Telefonun çeker, bilgisayarın düşünür. Sonuç yaklaşık saniyenin onda birinde telefonun ekranında.
+PhoneToPC, Android telefonunun kamera görüntüsünü Windows bilgisayarına gönderir. Bilgisayar araçları, insanları ve hayvanları bulur, plakaları ve trafik levhalarını okur ve hepsini canlı olarak telefonun ekranına çizer. Ücretsiz ve açık kaynaktır.
+Windows için indir
+Android için indir
+Nasıl görünüyor
+Erken uyarır|Önünde yakında biri ya da bir şey olunca kutu kırmızıya döner.
+Plaka okur|Türkiye ve 41 Avrupa ülkesi. Her plaka bilgisayarına kaydedilir.
+Trafik levhası okur|Türkiye, Avrupa ve ABD levhaları, geçerli hız sınırıyla birlikte.
+Kalabalığı takip eder|Herkesin kendi kutusu olur ve kutu onun üzerinde kalır.
+Hayvanları bulur|Kedi ve köpekten ata, ineğe ve ayıya kadar on tür.
+Ne yaptığını gösterir|Bilgisayar penceresi sayıları, hızı ve gecikmeyi canlı gösterir.
+Neler yapar
+Araçlar, insanlar ve hayvanlar|Otomobil, otobüs, kamyon, motosiklet, bisiklet, insan ve hayvan. Telefon sallansa da kutular yerinde kalır.
+Mesafe ve hız|Her araç için tahmini değer, ayrıca hareket ediyor mu duruyor mu bilgisi.
+Uyarılar|Çok yakın olan ya da fren yapan araç ve önündeki insan ya da hayvan için.
+İnsan analizi|Vücut çizgileri, yüz hattı ve eller, elinde ne tuttuğu ve ne giydiği. Kişinin kim olduğunu tanımaz.
+Trafik ışığı ve hava aracı|Kırmızı, sarı ya da yeşil; uçak ya da helikopter.
+Gece modu|Karanlıkta daha çok ışık ve daha parlak görüntü.
+Video|Kutularla birlikte 1080p kaydeder, galeriye koyar.
+Evden uzakta da çalışır|Mobil veriyle de bağlanır. Kodu bir kez yazarsın, sonra kendiliğinden bağlanır.
+Az internet harcar|Durağan görüntüde saatte yaklaşık 0,3 GB, sokakta 0,6 ile 0,8 GB.
+Bilgisayarı kapatır|Bilgisayarda belirlediğin şifreyle, telefonundan.
+Nasıl çalışır
+Telefon sıkıştırılmış videoyu doğrudan bilgisayarına gönderir. Bilgisayarın ekran kartı yapay zekâ modellerini çalıştırır ve yalnızca konumları ve adları geri yollar. Telefon da kutuları canlı görüntünün üzerine çizer.
+Kurulum
+Bilgisayarında
+`PhoneToPC-Setup.exe` dosyasını indir, aç ve Kur'a bas. Yönetici izni gerekmez.
+Windows uyarı gösterirse Ek bilgi'yi, sonra Yine de çalıştır'ı seç. Dosyanın ücretli sertifikası yok.
+PhoneToPC'yi aç. 8 karakterlik bir kod gösterir.
+Telefonunda
+`PhoneToPC.apk` dosyasını indir ve aç. Android sorarsa yüklemeye izin ver.
+Kameraya izin ver. Konum isteğe bağlıdır, hızları daha doğru yapar.
+Bilgisayardaki kodu yaz ve bağlan. Bunu yalnızca bir kez yaparsın.
+Gereksinimler
+Bilgisayar|Windows 10 ya da 11, 64 bit
+Ekran kartı|Akıcı görüntü için DirectX 12 destekli kart; yoksa daha yavaş çalışır
+Telefon|Android 8 ya da üstü
+Ağ|Aynı Wi-Fi ya da iki cihazda da internet
+Gizlilik ve güvenlik
+Video telefondan doğrudan bilgisayarına gider ve AES-256 ile şifrelenir. Hesap yok, video sunucusu yok.
+İki cihaz birbirini bulmak için ntfy.sh üzerinden kısa, şifreli bir mesaj paylaşır ve adresini herkese açık bir STUN sunucusundan öğrenir.
+Plakalar bilgisayarında kalır. Kişisel veridir, bulunduğun yerin yasalarına uy. İstersen 48 saatte bir silinir.
+PhoneToPC bir yardımcıdır, güvenlik sistemi değildir. Mesafe ve hızlar tahminidir, gözden kaçırdığı şeyler olabilir. Araç sürerken telefon kullanma.
+Sorular
+Kod değişir mi?|Hayır. Sen bilgisayardan değiştirene kadar aynı kalır.
+Ağ bağlantıyı engelledi diyor.|Bazı mobil ağlar doğrudan bağlantıya izin vermez. Başka bir ağ ya da aynı Wi-Fi'yi dene.
+iPhone sürümü var mı?|Henüz yok.
+Kaynak koddan çalıştırma
+Python 3.12 gerekir. En yeni sürümden `models.zip` dosyasını indir ve `server/` klasörüne aç. Teknik kılavuz Android uygulamasını, testleri ve bütün seçenekleri anlatır (İngilizce).
+Lisans ve kaynaklar
+PhoneToPC, GNU AGPL-3.0 lisanslı özgür yazılımdır. Kullanabilir, değiştirebilir ve paylaşabilirsin; değiştirdiğin sürümü yayınlarsan onun kaynak kodunu da yayınlaman gerekir. Başkalarına ait modeller, kütüphaneler ve görseller:
+@de|Deutsch|de
+Dein Handy filmt, dein PC denkt. Das Ergebnis ist nach etwa einer Zehntelsekunde auf dem Handy.
+PhoneToPC schickt das Kamerabild eines Android-Handys an deinen Windows-PC. Der PC findet Fahrzeuge, Menschen und Tiere, liest Kennzeichen und Verkehrsschilder und zeichnet alles live auf das Handy. Kostenlos und quelloffen.
+Für Windows laden
+Für Android laden
+So sieht es aus
+Warnt früh|Der Rahmen wird rot, wenn jemand oder etwas dicht vor dir ist.
+Liest Kennzeichen|Türkei und 41 europäische Länder. Jedes Kennzeichen wird auf deinem PC gespeichert.
+Liest Verkehrsschilder|Schilder aus der Türkei, Europa und den USA, mit dem aktuellen Tempolimit.
+Behält viele im Blick|Jeder bekommt einen eigenen Rahmen, der an ihm bleibt.
+Erkennt Tiere|Zehn Arten, von Katze und Hund bis Pferd, Kuh und Bär.
+Zeigt, was es tut|Das PC-Fenster zeigt Anzahl, Tempo und Verzögerung live.
+Was es kann
+Fahrzeuge, Menschen und Tiere|Autos, Busse, Lkw, Motorräder, Fahrräder, Menschen und Tiere. Die Rahmen bleiben am Platz, auch wenn das Handy wackelt.
+Abstand und Tempo|Eine Schätzung für jedes Fahrzeug und ob es fährt oder steht.
+Warnungen|Bei einem Auto, das zu nah ist oder bremst, und bei Menschen oder Tieren vor dir.
+Personenanalyse|Körperlinien, Gesichtsumriss und Hände, was jemand hält und trägt. Es erkennt nicht, wer jemand ist.
+Ampeln und Luftfahrzeuge|Rot, Gelb oder Grün; Flugzeug oder Hubschrauber.
+Nachtmodus|Mehr Licht im Dunkeln und ein helleres Bild.
+Video|Nimmt 1080p mit den Rahmen auf und legt es in die Galerie.
+Auch unterwegs|Auch über mobile Daten. Den Code gibst du einmal ein, danach verbindet es sich von selbst.
+Wenig Datenverbrauch|Etwa 0,3 GB pro Stunde bei ruhigem Bild, 0,6 bis 0,8 GB auf der Straße.
+Fährt den PC herunter|Vom Handy aus, mit einem Passwort, das du am PC festlegst.
+So funktioniert es
+Das Handy schickt komprimiertes Video direkt an deinen PC. Die Grafikkarte des PCs führt die KI-Modelle aus und schickt nur Positionen und Namen zurück. Das Handy zeichnet die Rahmen auf das Livebild.
+Installation
+Auf dem PC
+`PhoneToPC-Setup.exe` laden, öffnen und auf Installieren klicken. Administratorrechte sind nicht nötig.
+Wenn Windows warnt: Weitere Informationen, dann Trotzdem ausführen. Die Datei hat kein bezahltes Zertifikat.
+PhoneToPC öffnen. Es zeigt einen Code mit 8 Zeichen.
+Auf dem Handy
+`PhoneToPC.apk` laden und öffnen. Wenn Android fragt, die Installation erlauben.
+Kamera erlauben. Der Standort ist freiwillig und macht Geschwindigkeiten genauer.
+Den Code vom PC eingeben und verbinden. Das machst du nur einmal.
+Voraussetzungen
+PC|Windows 10 oder 11, 64 Bit
+Grafik|DirectX-12-Karte für ein flüssiges Bild; ohne sie langsamer
+Handy|Android 8 oder neuer
+Netz|Dasselbe WLAN oder Internet auf beiden Geräten
+Datenschutz und Sicherheit
+Das Video geht direkt vom Handy zum PC, verschlüsselt mit AES-256. Es gibt kein Konto und keinen Videoserver.
+Um sich zu finden, tauschen beide Geräte eine kurze verschlüsselte Nachricht über ntfy.sh aus und fragen einen öffentlichen STUN-Server nach ihrer Adresse.
+Kennzeichen bleiben auf deinem PC. Sie sind personenbezogene Daten, halte dich an das Recht deines Landes. Auf Wunsch werden sie alle 48 Stunden gelöscht.
+PhoneToPC ist eine Hilfe, kein Sicherheitssystem. Abstände und Geschwindigkeiten sind Schätzungen, und es kann etwas übersehen. Benutze das Handy nicht beim Fahren.
+Fragen
+Ändert sich der Code?|Nein. Er bleibt gleich, bis du ihn am PC änderst.
+Es heißt, das Netz habe die Verbindung blockiert.|Manche Mobilfunknetze erlauben keine direkten Verbindungen. Versuche ein anderes Netz oder dasselbe WLAN.
+Gibt es eine iPhone-Version?|Noch nicht.
+Aus dem Quellcode starten
+Du brauchst Python 3.12. Lade `models.zip` aus der neuesten Version und entpacke es nach `server/`. Die technische Anleitung (Englisch) erklärt die Android-App, die Tests und alle Optionen.
+Lizenz und Quellen
+PhoneToPC ist freie Software unter der GNU AGPL-3.0. Du darfst es nutzen, ändern und weitergeben; wenn du eine geänderte Version veröffentlichst, musst du auch ihren Quellcode veröffentlichen. Modelle, Bibliotheken und Bilder anderer:
+@fr|Français|fr
+Ton téléphone filme, ton PC réfléchit. Le résultat s'affiche sur le téléphone en un dixième de seconde environ.
+PhoneToPC envoie l'image de la caméra d'un téléphone Android à ton PC Windows. Le PC repère les véhicules, les personnes et les animaux, lit les plaques et les panneaux, et dessine le tout en direct sur le téléphone. Gratuit et open source.
+Télécharger pour Windows
+Télécharger pour Android
+En images
+Prévient à temps|Le cadre devient rouge quand quelqu'un ou quelque chose est tout près devant toi.
+Lit les plaques|Turquie et 41 pays d'Europe. Chaque plaque est enregistrée sur ton PC.
+Lit les panneaux|Panneaux de Turquie, d'Europe et des États-Unis, avec la limite de vitesse en cours.
+Suit une foule|Chacun a son propre cadre, qui reste sur lui.
+Repère les animaux|Dix espèces, du chat et du chien au cheval, à la vache et à l'ours.
+Montre ce qu'il fait|La fenêtre du PC affiche en direct les nombres, la vitesse et le délai.
+Ce qu'il fait
+Véhicules, personnes et animaux|Voitures, bus, camions, motos, vélos, personnes et animaux. Les cadres restent en place même si le téléphone bouge.
+Distance et vitesse|Une estimation pour chaque véhicule, et s'il roule ou s'il est arrêté.
+Alertes|Pour une voiture trop proche ou qui freine, et pour une personne ou un animal devant toi.
+Analyse des personnes|Lignes du corps, contour du visage et mains, ce que la personne tient et porte. Il ne reconnaît pas qui elle est.
+Feux et aéronefs|Rouge, orange ou vert ; avion ou hélicoptère.
+Mode nuit|Plus de lumière dans le noir et une image plus claire.
+Vidéo|Enregistre en 1080p dans la galerie, avec les cadres.
+Fonctionne loin de chez toi|Aussi en données mobiles. Tu tapes un code une fois, ensuite la connexion est automatique.
+Peu de données|Environ 0,3 Go par heure pour une scène fixe, 0,6 à 0,8 Go dans la rue.
+Éteint ton PC|Depuis le téléphone, avec un mot de passe choisi sur le PC.
+Comment ça marche
+Le téléphone envoie la vidéo compressée directement à ton PC. La carte graphique du PC fait tourner les modèles d'IA et ne renvoie que les positions et les noms. Le téléphone dessine ensuite les cadres sur l'image en direct.
+Installation
+Sur le PC
+Télécharge et ouvre `PhoneToPC-Setup.exe`, puis clique sur Installer. Aucun droit d'administrateur n'est nécessaire.
+Si Windows affiche un avertissement, choisis Informations complémentaires, puis Exécuter quand même. Le fichier n'a pas de certificat payant.
+Ouvre PhoneToPC. Il affiche un code de 8 caractères.
+Sur le téléphone
+Télécharge et ouvre `PhoneToPC.apk`. Si Android le demande, autorise l'installation.
+Autorise la caméra. La position est facultative et rend les vitesses plus précises.
+Tape le code du PC et connecte-toi. Tu ne le fais qu'une fois.
+Configuration requise
+PC|Windows 10 ou 11, 64 bits
+Carte graphique|Compatible DirectX 12 pour une image fluide ; plus lent sans elle
+Téléphone|Android 8 ou plus récent
+Réseau|Le même Wi-Fi, ou Internet sur les deux
+Vie privée et sécurité
+La vidéo va directement du téléphone au PC, chiffrée en AES-256. Pas de compte, pas de serveur vidéo.
+Pour se trouver, les deux appareils échangent un court message chiffré via ntfy.sh et demandent leur adresse à un serveur STUN public.
+Les plaques restent sur ton PC. Ce sont des données personnelles : respecte la loi de ton pays. Tu peux les faire effacer toutes les 48 heures.
+PhoneToPC est une aide, pas un système de sécurité. Les distances et les vitesses sont estimées et il peut manquer des choses. N'utilise pas le téléphone en conduisant.
+Questions
+Le code change-t-il ?|Non. Il reste le même jusqu'à ce que tu le changes sur le PC.
+Il dit que le réseau a bloqué la connexion.|Certains réseaux mobiles n'autorisent pas les connexions directes. Essaie un autre réseau ou le même Wi-Fi.
+Existe-t-il une version iPhone ?|Pas encore.
+Lancer depuis le code source
+Il faut Python 3.12. Télécharge `models.zip` depuis la dernière version et décompresse-le dans `server/`. Le guide technique (en anglais) explique l'application Android, les tests et toutes les options.
+Licence et crédits
+PhoneToPC est un logiciel libre sous licence GNU AGPL-3.0. Tu peux l'utiliser, le modifier et le partager ; si tu publies une version modifiée, tu dois aussi publier son code source. Modèles, bibliothèques et images d'autres auteurs :
+@es|Español|es
+Tu teléfono graba, tu PC piensa. El resultado vuelve a la pantalla del teléfono en una décima de segundo aproximadamente.
+PhoneToPC envía la imagen de la cámara de un teléfono Android a tu PC con Windows. El PC encuentra vehículos, personas y animales, lee matrículas y señales de tráfico, y lo dibuja todo en directo en el teléfono. Es gratis y de código abierto.
+Descargar para Windows
+Descargar para Android
+Míralo en acción
+Avisa a tiempo|El recuadro se pone rojo cuando alguien o algo está cerca, delante de ti.
+Lee matrículas|Turquía y 41 países europeos. Cada matrícula se guarda en tu PC.
+Lee señales de tráfico|Señales de Turquía, Europa y EE. UU., con el límite de velocidad actual.
+Sigue a mucha gente|Cada persona tiene su propio recuadro, que no se separa de ella.
+Detecta animales|Diez especies, de gatos y perros a caballos, vacas y osos.
+Muestra lo que hace|La ventana del PC muestra en directo los recuentos, la velocidad y el retardo.
+Qué hace
+Vehículos, personas y animales|Coches, autobuses, camiones, motos, bicicletas, personas y animales. Los recuadros no se mueven de su sitio aunque tiemble el teléfono.
+Distancia y velocidad|Una estimación para cada vehículo, y si se mueve o está parado.
+Avisos|Si un coche está demasiado cerca o frena, y si hay una persona o un animal delante de ti.
+Análisis de personas|Líneas del cuerpo, contorno de la cara y manos, qué lleva puesto y qué sostiene. No reconoce quién es.
+Semáforos y aeronaves|Rojo, amarillo o verde; avión o helicóptero.
+Modo nocturno|Más luz en la oscuridad y una imagen más clara.
+Vídeo|Graba en 1080p en la galería con los recuadros incluidos.
+Funciona fuera de casa|También con datos móviles. Escribes un código una vez y después se conecta solo.
+Pocos datos|Unos 0,3 GB por hora en una escena quieta, de 0,6 a 0,8 GB en la calle.
+Apaga tu PC|Desde el teléfono, con una contraseña que eliges en el PC.
+Cómo funciona
+El teléfono envía vídeo comprimido directamente a tu PC. La tarjeta gráfica del PC ejecuta los modelos de IA y devuelve solo las posiciones y los nombres. Luego el teléfono dibuja los recuadros sobre la imagen en directo.
+Instalación
+En el PC
+Descarga y abre `PhoneToPC-Setup.exe` y pulsa Instalar. No hacen falta permisos de administrador.
+Si Windows muestra un aviso, elige Más información y después Ejecutar de todas formas. El archivo no tiene un certificado de pago.
+Abre PhoneToPC. Muestra un código de 8 caracteres.
+En el teléfono
+Descarga y abre `PhoneToPC.apk`. Si Android pregunta, permite la instalación.
+Permite la cámara. La ubicación es opcional y da velocidades más precisas.
+Escribe el código del PC y conéctate. Solo lo haces una vez.
+Requisitos
+PC|Windows 10 u 11, 64 bits
+Gráfica|Tarjeta con DirectX 12 para una imagen fluida; sin ella va más lento
+Teléfono|Android 8 o posterior
+Red|La misma Wi-Fi, o internet en los dos
+Privacidad y seguridad
+El vídeo va directamente del teléfono al PC, cifrado con AES-256. No hay cuenta ni servidor de vídeo.
+Para encontrarse, los dos dispositivos intercambian un mensaje corto y cifrado por ntfy.sh y preguntan su dirección a un servidor STUN público.
+Las matrículas se quedan en tu PC. Son datos personales, así que cumple la ley de tu país. Puedes hacer que se borren cada 48 horas.
+PhoneToPC es una ayuda, no un sistema de seguridad. Las distancias y velocidades son estimaciones y puede pasar cosas por alto. No uses el teléfono mientras conduces.
+Preguntas
+¿Cambia el código?|No. Sigue igual hasta que lo cambies en el PC.
+Dice que la red bloqueó la conexión.|Algunas redes móviles no permiten conexiones directas. Prueba otra red o la misma Wi-Fi.
+¿Hay versión para iPhone?|Todavía no.
+Ejecutar desde el código fuente
+Necesitas Python 3.12. Descarga `models.zip` de la última versión y descomprímelo en `server/`. La guía técnica (en inglés) explica la app de Android, las pruebas y todas las opciones.
+Licencia y créditos
+PhoneToPC es software libre con licencia GNU AGPL-3.0. Puedes usarlo, modificarlo y compartirlo; si publicas una versión modificada, también debes publicar su código fuente. Modelos, bibliotecas e imágenes de otros:
+@pt|Português|pt
+Seu celular filma, seu PC pensa. O resultado volta à tela do celular em cerca de um décimo de segundo.
+O PhoneToPC envia a imagem da câmera de um celular Android para o seu PC com Windows. O PC encontra veículos, pessoas e animais, lê placas de carros e placas de trânsito, e desenha tudo ao vivo no celular. É gratuito e de código aberto.
+Baixar para Windows
+Baixar para Android
+Veja funcionando
+Avisa cedo|A caixa fica vermelha quando alguém ou algo está perto, à sua frente.
+Lê placas de carros|Turquia e 41 países europeus. Cada placa fica salva no seu PC.
+Lê placas de trânsito|Placas da Turquia, da Europa e dos EUA, com o limite de velocidade atual.
+Acompanha uma multidão|Cada pessoa tem a própria caixa, que continua sobre ela.
+Encontra animais|Dez tipos, de gatos e cães a cavalos, vacas e ursos.
+Mostra o que faz|A janela do PC mostra contagens, velocidade e atraso ao vivo.
+O que ele faz
+Veículos, pessoas e animais|Carros, ônibus, caminhões, motos, bicicletas, pessoas e animais. As caixas ficam no lugar mesmo quando o celular treme.
+Distância e velocidade|Uma estimativa para cada veículo, e se ele está em movimento ou parado.
+Avisos|Para um carro perto demais ou freando, e para uma pessoa ou um animal à sua frente.
+Análise de pessoas|Linhas do corpo, contorno do rosto e mãos, o que a pessoa segura e veste. Não reconhece quem ela é.
+Semáforos e aeronaves|Vermelho, amarelo ou verde; avião ou helicóptero.
+Modo noturno|Mais luz no escuro e uma imagem mais clara.
+Vídeo|Grava em 1080p na galeria, já com as caixas.
+Funciona longe de casa|Também com dados móveis. Você digita um código uma vez e depois ele se conecta sozinho.
+Poucos dados|Cerca de 0,3 GB por hora em uma cena parada, 0,6 a 0,8 GB na rua.
+Desliga o PC|Pelo celular, com uma senha que você define no PC.
+Como funciona
+O celular envia vídeo comprimido direto para o seu PC. A placa de vídeo do PC executa os modelos de IA e devolve só as posições e os nomes. Depois o celular desenha as caixas sobre a imagem ao vivo.
+Instalação
+No PC
+Baixe e abra `PhoneToPC-Setup.exe` e clique em Instalar. Não precisa de direitos de administrador.
+Se o Windows mostrar um aviso, escolha Mais informações e depois Executar assim mesmo. O arquivo não tem um certificado pago.
+Abra o PhoneToPC. Ele mostra um código de 8 caracteres.
+No celular
+Baixe e abra `PhoneToPC.apk`. Se o Android perguntar, permita a instalação.
+Permita a câmera. A localização é opcional e deixa as velocidades mais precisas.
+Digite o código do PC e conecte. Você só faz isso uma vez.
+Requisitos
+PC|Windows 10 ou 11, 64 bits
+Placa de vídeo|Com DirectX 12 para uma imagem fluida; sem ela fica mais lento
+Celular|Android 8 ou mais recente
+Rede|O mesmo Wi-Fi, ou internet nos dois
+Privacidade e segurança
+O vídeo vai direto do celular para o PC, criptografado com AES-256. Não há conta nem servidor de vídeo.
+Para se encontrarem, os dois aparelhos trocam uma mensagem curta e criptografada pelo ntfy.sh e perguntam o próprio endereço a um servidor STUN público.
+As placas ficam no seu PC. São dados pessoais, então siga a lei do seu país. Você pode fazer com que sejam apagadas a cada 48 horas.
+O PhoneToPC é uma ajuda, não um sistema de segurança. Distâncias e velocidades são estimativas e ele pode deixar passar coisas. Não use o celular enquanto dirige.
+Perguntas
+O código muda?|Não. Ele continua o mesmo até você mudar no PC.
+Aparece que a rede bloqueou a conexão.|Algumas redes móveis não permitem conexões diretas. Tente outra rede ou o mesmo Wi-Fi.
+Existe versão para iPhone?|Ainda não.
+Executar a partir do código-fonte
+Você precisa do Python 3.12. Baixe `models.zip` da versão mais recente e descompacte em `server/`. O guia técnico (em inglês) explica o app Android, os testes e todas as opções.
+Licença e créditos
+O PhoneToPC é software livre sob a licença GNU AGPL-3.0. Você pode usar, alterar e compartilhar; se publicar uma versão alterada, deve publicar também o código-fonte dela. Modelos, bibliotecas e imagens de outras pessoas:
+@it|Italiano|it
+Il telefono riprende, il PC pensa. Il risultato torna sullo schermo del telefono in circa un decimo di secondo.
+PhoneToPC invia l'immagine della fotocamera di un telefono Android al tuo PC Windows. Il PC trova veicoli, persone e animali, legge targhe e cartelli stradali e disegna tutto dal vivo sul telefono. È gratuito e open source.
+Scarica per Windows
+Scarica per Android
+Guardalo in azione
+Avvisa in tempo|Il riquadro diventa rosso quando qualcuno o qualcosa è vicino davanti a te.
+Legge le targhe|Turchia e 41 paesi europei. Ogni targa viene salvata sul tuo PC.
+Legge i cartelli stradali|Cartelli di Turchia, Europa e USA, con il limite di velocità attuale.
+Segue una folla|Ognuno ha il proprio riquadro, che gli resta addosso.
+Riconosce gli animali|Dieci specie, da gatti e cani a cavalli, mucche e orsi.
+Mostra cosa fa|La finestra del PC mostra dal vivo conteggi, velocità e ritardo.
+Cosa fa
+Veicoli, persone e animali|Auto, autobus, camion, moto, biciclette, persone e animali. I riquadri restano al loro posto anche se il telefono trema.
+Distanza e velocità|Una stima per ogni veicolo, e se è in movimento o fermo.
+Avvisi|Per un'auto troppo vicina o che frena, e per una persona o un animale davanti a te.
+Analisi delle persone|Linee del corpo, contorno del viso e mani, cosa una persona tiene e indossa. Non riconosce chi è.
+Semafori e velivoli|Rosso, giallo o verde; aereo o elicottero.
+Modalità notte|Più luce al buio e un'immagine più chiara.
+Video|Registra in 1080p nella galleria con i riquadri inclusi.
+Funziona fuori casa|Anche con i dati mobili. Digiti un codice una volta, poi si collega da solo.
+Pochi dati|Circa 0,3 GB all'ora per una scena ferma, da 0,6 a 0,8 GB in strada.
+Spegne il PC|Dal telefono, con una password che imposti sul PC.
+Come funziona
+Il telefono invia il video compresso direttamente al tuo PC. La scheda grafica del PC esegue i modelli di IA e restituisce solo posizioni e nomi. Il telefono disegna poi i riquadri sull'immagine dal vivo.
+Installazione
+Sul PC
+Scarica e apri `PhoneToPC-Setup.exe`, poi premi Installa. Non servono diritti di amministratore.
+Se Windows mostra un avviso, scegli Ulteriori informazioni e poi Esegui comunque. Il file non ha un certificato a pagamento.
+Apri PhoneToPC. Mostra un codice di 8 caratteri.
+Sul telefono
+Scarica e apri `PhoneToPC.apk`. Se Android lo chiede, consenti l'installazione.
+Consenti la fotocamera. La posizione è facoltativa e rende le velocità più precise.
+Digita il codice del PC e collegati. Lo fai una volta sola.
+Requisiti
+PC|Windows 10 o 11, 64 bit
+Scheda grafica|Con DirectX 12 per un'immagine fluida; senza è più lento
+Telefono|Android 8 o successivo
+Rete|La stessa Wi-Fi, o internet su entrambi
+Privacy e sicurezza
+Il video va direttamente dal telefono al PC, cifrato con AES-256. Non ci sono account né server video.
+Per trovarsi, i due dispositivi si scambiano un breve messaggio cifrato tramite ntfy.sh e chiedono il proprio indirizzo a un server STUN pubblico.
+Le targhe restano sul tuo PC. Sono dati personali: rispetta la legge del tuo paese. Puoi farle cancellare ogni 48 ore.
+PhoneToPC è un aiuto, non un sistema di sicurezza. Distanze e velocità sono stime e può non vedere qualcosa. Non usare il telefono mentre guidi.
+Domande
+Il codice cambia?|No. Resta lo stesso finché non lo cambi sul PC.
+Dice che la rete ha bloccato la connessione.|Alcune reti mobili non permettono connessioni dirette. Prova un'altra rete o la stessa Wi-Fi.
+C'è una versione per iPhone?|Non ancora.
+Avvio dal codice sorgente
+Serve Python 3.12. Scarica `models.zip` dall'ultima versione e decomprimilo in `server/`. La guida tecnica (in inglese) spiega l'app Android, i test e tutte le opzioni.
+Licenza e crediti
+PhoneToPC è software libero con licenza GNU AGPL-3.0. Puoi usarlo, modificarlo e condividerlo; se pubblichi una versione modificata, devi pubblicare anche il suo codice sorgente. Modelli, librerie e immagini di altri:
+@ru|Русский|ru
+Телефон снимает, компьютер думает. Результат появляется на экране телефона примерно за десятую долю секунды.
+PhoneToPC отправляет изображение с камеры телефона Android на ваш компьютер с Windows. Компьютер находит машины, людей и животных, читает номера и дорожные знаки и рисует всё это на телефоне в реальном времени. Программа бесплатная, с открытым исходным кодом.
+Скачать для Windows
+Скачать для Android
+Как это выглядит
+Предупреждает заранее|Рамка становится красной, когда кто-то или что-то близко перед вами.
+Читает номера|Турция и 41 страна Европы. Каждый номер сохраняется на вашем компьютере.
+Читает дорожные знаки|Знаки Турции, Европы и США, а также действующее ограничение скорости.
+Следит за толпой|У каждого своя рамка, и она остаётся на нём.
+Замечает животных|Десять видов: от кошек и собак до лошадей, коров и медведей.
+Показывает свою работу|В окне на компьютере видны количество, скорость и задержка.
+Что умеет
+Машины, люди и животные|Автомобили, автобусы, грузовики, мотоциклы, велосипеды, люди и животные. Рамки остаются на месте, даже если телефон трясётся.
+Расстояние и скорость|Оценка для каждой машины, а также едет она или стоит.
+Предупреждения|Если машина слишком близко или тормозит, и если перед вами человек или животное.
+Анализ людей|Линии тела, контур лица и руки, что человек держит и во что одет. Кто это, программа не определяет.
+Светофоры и воздушные суда|Красный, жёлтый или зелёный; самолёт или вертолёт.
+Ночной режим|Больше света в темноте и более яркая картинка.
+Видео|Записывает 1080p в галерею вместе с рамками.
+Работает вдали от дома|И через мобильный интернет. Код вводится один раз, потом подключение автоматическое.
+Мало трафика|Около 0,3 ГБ в час для неподвижной сцены, 0,6–0,8 ГБ для улицы.
+Выключает компьютер|С телефона, по паролю, который вы задали на компьютере.
+Как это работает
+Телефон отправляет сжатое видео прямо на ваш компьютер. Видеокарта компьютера запускает модели ИИ и возвращает только координаты и названия. Затем телефон рисует рамки поверх живого изображения.
+Установка
+На компьютере
+Скачайте и откройте `PhoneToPC-Setup.exe`, затем нажмите «Установить». Права администратора не нужны.
+Если Windows покажет предупреждение, выберите «Подробнее», затем «Выполнить в любом случае». У файла нет платного сертификата.
+Откройте PhoneToPC. Появится код из 8 символов.
+На телефоне
+Скачайте и откройте `PhoneToPC.apk`. Если Android спросит, разрешите установку.
+Разрешите доступ к камере. Геолокация необязательна, она делает скорость точнее.
+Введите код с компьютера и подключитесь. Это нужно сделать только один раз.
+Требования
+Компьютер|Windows 10 или 11, 64-разрядная
+Видеокарта|С DirectX 12 для плавной картинки; без неё медленнее
+Телефон|Android 8 или новее
+Сеть|Одна сеть Wi-Fi или интернет на обоих устройствах
+Конфиденциальность и безопасность
+Видео идёт напрямую с телефона на компьютер и шифруется AES-256. Нет ни учётной записи, ни видеосервера.
+Чтобы найти друг друга, устройства обмениваются коротким зашифрованным сообщением через ntfy.sh и узнают свой адрес у публичного STUN-сервера.
+Номера остаются на вашем компьютере. Это персональные данные, поэтому соблюдайте законы своей страны. Можно включить удаление каждые 48 часов.
+PhoneToPC — помощник, а не система безопасности. Расстояния и скорости приблизительны, что-то может быть не замечено. Не пользуйтесь телефоном за рулём.
+Вопросы
+Меняется ли код?|Нет. Он остаётся тем же, пока вы не измените его на компьютере.
+Пишет, что сеть заблокировала соединение.|Некоторые мобильные сети не разрешают прямые соединения. Попробуйте другую сеть или один и тот же Wi-Fi.
+Есть ли версия для iPhone?|Пока нет.
+Запуск из исходного кода
+Нужен Python 3.12. Скачайте `models.zip` из последнего выпуска и распакуйте в `server/`. Техническое руководство (на английском) описывает приложение для Android, тесты и все параметры.
+Лицензия и авторы
+PhoneToPC — свободная программа под лицензией GNU AGPL-3.0. Её можно использовать, изменять и распространять; если вы публикуете изменённую версию, нужно опубликовать и её исходный код. Модели, библиотеки и изображения других авторов:
+@zh|简体中文|zh
+手机负责拍摄，电脑负责分析，约十分之一秒后结果就回到手机屏幕上。
+PhoneToPC 把安卓手机的摄像头画面发送到你的 Windows 电脑。电脑会找出车辆、行人和动物，识别车牌和交通标志，并实时画在手机屏幕上。免费且开源。
+下载 Windows 版
+下载 Android 版
+实际效果
+提前提醒|当有人或物体在你前方很近时，方框会变红。
+识别车牌|支持土耳其和 41 个欧洲国家。每个车牌都保存在你的电脑上。
+识别交通标志|支持土耳其、欧洲和美国的标志，并显示当前限速。
+跟踪人群|每个人都有自己的方框，并始终跟着他。
+发现动物|共十种，从猫狗到马、牛和熊。
+显示工作状态|电脑窗口实时显示数量、速度和延迟。
+功能
+车辆、行人和动物|汽车、公交车、卡车、摩托车、自行车、行人和动物。即使手机晃动，方框也不会偏离。
+距离和速度|为每辆车给出估算值，并说明它在行驶还是停止。
+警告|前车太近或刹车时，以及前方有人或动物时发出提醒。
+人物分析|身体线条、面部轮廓和双手，以及手里拿着什么、穿戴着什么。不会识别此人是谁。
+红绿灯和飞行器|红灯、黄灯或绿灯；飞机或直升机。
+夜间模式|在暗处获得更多光线，画面更亮。
+视频|以 1080p 录制到相册，方框一并录入。
+在外也能用|使用移动数据也可以。只需输入一次代码，之后自动连接。
+省流量|静止画面每小时约 0.3 GB，街道画面 0.6 到 0.8 GB。
+关闭电脑|在手机上操作，使用你在电脑上设置的密码。
+工作原理
+手机把压缩视频直接发送到你的电脑。电脑的显卡运行 AI 模型，只把位置和名称传回来，然后手机把方框画在实时画面上。
+安装
+在电脑上
+下载并打开 `PhoneToPC-Setup.exe`，然后点击安装。不需要管理员权限。
+如果 Windows 显示警告，请选择“更多信息”，再选择“仍要运行”。该文件没有付费证书。
+打开 PhoneToPC，它会显示一个 8 位代码。
+在手机上
+下载并打开 `PhoneToPC.apk`。如果 Android 询问，请允许安装。
+允许使用摄像头。位置权限是可选的，可让速度更准确。
+输入电脑上的代码并连接。只需操作一次。
+系统要求
+电脑|Windows 10 或 11，64 位
+显卡|支持 DirectX 12 的显卡画面更流畅；没有则较慢
+手机|Android 8 或更高版本
+网络|同一 Wi-Fi，或两台设备都能上网
+隐私与安全
+视频从手机直接传到电脑，并使用 AES-256 加密。没有账号，也没有视频服务器。
+为了找到对方，两台设备会通过 ntfy.sh 交换一条简短的加密消息，并向公共 STUN 服务器查询自己的地址。
+车牌保存在你的电脑上。车牌属于个人数据，请遵守当地法律。你可以设置每 48 小时自动删除。
+PhoneToPC 只是辅助工具，不是安全系统。距离和速度都是估算值，也可能漏掉目标。开车时请勿使用手机。
+常见问题
+代码会变吗？|不会。在你从电脑上更改之前，它一直不变。
+提示网络阻止了连接。|有些移动网络不允许直接连接。请换一个网络，或使用同一 Wi-Fi。
+有 iPhone 版吗？|暂时没有。
+从源代码运行
+需要 Python 3.12。从最新版本下载 `models.zip` 并解压到 `server/`。技术指南（英文）介绍了 Android 应用、测试和所有选项。
+许可证与致谢
+PhoneToPC 是采用 GNU AGPL-3.0 许可证的自由软件。你可以使用、修改和分享；如果发布修改后的版本，也必须公开其源代码。他人提供的模型、库和图片：
+@ja|日本語|ja
+スマホが撮影し、PC が考えます。結果は約 0.1 秒でスマホの画面に戻ります。
+PhoneToPC は、Android スマホのカメラ映像を Windows PC に送ります。PC が車、人、動物を見つけ、ナンバープレートと道路標識を読み取り、すべてをスマホの画面にリアルタイムで描きます。無料のオープンソースです。
+Windows 版をダウンロード
+Android 版をダウンロード
+実際の画面
+早めに知らせる|すぐ前に人や物があると、枠が赤くなります。
+ナンバープレートを読む|トルコとヨーロッパ 41 か国に対応。読み取った番号は PC に保存されます。
+道路標識を読む|トルコ、ヨーロッパ、アメリカの標識と、現在の制限速度を表示します。
+大勢を追跡|一人ひとりに枠が付き、動いても離れません。
+動物を見つける|猫や犬から馬、牛、クマまで 10 種類。
+動作が見える|PC の画面に、数、速度、遅延がリアルタイムで表示されます。
+できること
+車、人、動物|乗用車、バス、トラック、バイク、自転車、人、動物。スマホが揺れても枠はずれません。
+距離と速度|車ごとの推定値と、走行中か停止中かを表示します。
+警告|前の車が近すぎるときやブレーキをかけたとき、前に人や動物がいるときに知らせます。
+人物分析|体の線、顔の輪郭、手、持ち物や身に着けている物。誰であるかは識別しません。
+信号と航空機|赤、黄、青。飛行機かヘリコプターか。
+夜間モード|暗い場所でより多くの光を取り込み、映像を明るくします。
+動画|枠を描き込んだ 1080p の動画をギャラリーに保存します。
+外出先でも使える|モバイル通信でもつながります。コードの入力は一度だけで、その後は自動接続です。
+少ない通信量|動きのない場面で 1 時間に約 0.3 GB、街中で 0.6～0.8 GB。
+PC をシャットダウン|PC で決めたパスワードを使い、スマホから行えます。
+仕組み
+スマホは圧縮した映像を PC に直接送ります。PC のグラフィックカードが AI モデルを動かし、位置と名前だけを返します。スマホはその枠をリアルタイムの映像に重ねて描きます。
+インストール
+PC で
+`PhoneToPC-Setup.exe` をダウンロードして開き、「インストール」を押します。管理者権限は不要です。
+Windows の警告が出たら「詳細情報」、「実行」の順に選びます。このファイルには有料の証明書がありません。
+PhoneToPC を開くと、8 文字のコードが表示されます。
+スマホで
+`PhoneToPC.apk` をダウンロードして開きます。Android に確認されたら、インストールを許可します。
+カメラを許可します。位置情報は任意で、許可すると速度がより正確になります。
+PC のコードを入力して接続します。この操作は一度だけです。
+必要なもの
+PC|Windows 10 または 11、64 ビット
+グラフィック|滑らかな表示には DirectX 12 対応カード。ない場合は遅くなります
+スマホ|Android 8 以降
+ネットワーク|同じ Wi-Fi、または両方のインターネット接続
+プライバシーと安全
+映像はスマホから PC に直接送られ、AES-256 で暗号化されます。アカウントも映像サーバーもありません。
+互いを見つけるために、2 台の機器は ntfy.sh を通じて短い暗号化メッセージを交換し、公開 STUN サーバーに自分のアドレスを問い合わせます。
+ナンバーは PC に残ります。個人データにあたるため、お住まいの地域の法律に従ってください。48 時間ごとに削除する設定もあります。
+PhoneToPC は補助ツールであり、安全装置ではありません。距離と速度は推定値で、見落としもあります。運転中にスマホを操作しないでください。
+よくある質問
+コードは変わりますか？|いいえ。PC で変更するまで同じです。
+ネットワークが接続をブロックしたと表示されます。|直接接続を許可しないモバイル回線があります。別のネットワークか、同じ Wi-Fi をお試しください。
+iPhone 版はありますか？|まだありません。
+ソースから実行
+Python 3.12 が必要です。最新リリースから `models.zip` をダウンロードし、`server/` に展開してください。Android アプリ、テスト、すべてのオプションは技術ガイド（英語）で説明しています。
+ライセンスとクレジット
+PhoneToPC は GNU AGPL-3.0 の自由ソフトウェアです。使用、変更、共有ができます。変更版を公開する場合は、そのソースコードも公開する必要があります。他の方によるモデル、ライブラリ、画像：
+@ko|한국어|ko
+휴대폰이 촬영하고 PC가 분석합니다. 결과는 약 0.1초 만에 휴대폰 화면에 나타납니다.
+PhoneToPC는 안드로이드 휴대폰의 카메라 화면을 Windows PC로 보냅니다. PC가 차량, 사람, 동물을 찾고 번호판과 교통 표지판을 읽어 휴대폰 화면에 실시간으로 그립니다. 무료 오픈 소스입니다.
+Windows용 다운로드
+Android용 다운로드
+실제 화면
+미리 알려 줍니다|바로 앞에 사람이나 물체가 있으면 상자가 빨간색으로 바뀝니다.
+번호판을 읽습니다|튀르키예와 유럽 41개국. 읽은 번호판은 PC에 저장됩니다.
+교통 표지판을 읽습니다|튀르키예, 유럽, 미국 표지판과 현재 제한 속도를 표시합니다.
+여러 사람을 추적합니다|사람마다 자기 상자가 있고, 움직여도 계속 따라갑니다.
+동물을 찾습니다|고양이와 개부터 말, 소, 곰까지 10종.
+작동 상태를 보여 줍니다|PC 창에 개수, 속도, 지연 시간이 실시간으로 표시됩니다.
+주요 기능
+차량, 사람, 동물|승용차, 버스, 트럭, 오토바이, 자전거, 사람, 동물. 휴대폰이 흔들려도 상자가 제자리에 있습니다.
+거리와 속도|차량마다 추정값을 표시하고, 움직이는지 멈췄는지 알려 줍니다.
+경고|앞차가 너무 가깝거나 브레이크를 밟을 때, 앞에 사람이나 동물이 있을 때 알려 줍니다.
+사람 분석|몸의 선, 얼굴 윤곽, 손, 들고 있는 것과 착용한 것. 누구인지는 식별하지 않습니다.
+신호등과 항공기|빨간불, 노란불, 초록불. 비행기인지 헬리콥터인지.
+야간 모드|어두운 곳에서 빛을 더 받아 화면이 밝아집니다.
+동영상|상자가 그려진 1080p 영상을 갤러리에 저장합니다.
+집 밖에서도 작동|모바일 데이터로도 연결됩니다. 코드는 한 번만 입력하면 이후 자동으로 연결됩니다.
+적은 데이터|정지된 장면은 시간당 약 0.3GB, 거리에서는 0.6~0.8GB.
+PC 끄기|PC에서 정한 비밀번호로 휴대폰에서 끌 수 있습니다.
+작동 방식
+휴대폰은 압축한 영상을 PC로 직접 보냅니다. PC의 그래픽 카드가 AI 모델을 실행하고 위치와 이름만 돌려보냅니다. 그러면 휴대폰이 실시간 화면 위에 상자를 그립니다.
+설치
+PC에서
+`PhoneToPC-Setup.exe`를 다운로드해 열고 설치를 누릅니다. 관리자 권한은 필요 없습니다.
+Windows 경고가 나오면 추가 정보를 누른 다음 실행을 선택합니다. 파일에 유료 인증서가 없기 때문입니다.
+PhoneToPC를 열면 8자리 코드가 표시됩니다.
+휴대폰에서
+`PhoneToPC.apk`를 다운로드해 엽니다. Android가 물으면 설치를 허용합니다.
+카메라를 허용합니다. 위치는 선택 사항이며 속도를 더 정확하게 합니다.
+PC의 코드를 입력하고 연결합니다. 한 번만 하면 됩니다.
+요구 사항
+PC|Windows 10 또는 11, 64비트
+그래픽|부드러운 화면을 위해 DirectX 12 카드 필요. 없으면 더 느립니다
+휴대폰|Android 8 이상
+네트워크|같은 Wi-Fi 또는 두 기기 모두 인터넷 연결
+개인정보와 안전
+영상은 휴대폰에서 PC로 직접 전송되며 AES-256으로 암호화됩니다. 계정도 영상 서버도 없습니다.
+서로를 찾기 위해 두 기기는 ntfy.sh를 통해 짧은 암호화 메시지를 주고받고, 공개 STUN 서버에 자기 주소를 물어봅니다.
+번호판은 PC에만 남습니다. 개인정보이므로 해당 지역의 법을 지키세요. 48시간마다 삭제되도록 설정할 수 있습니다.
+PhoneToPC는 보조 도구이며 안전 시스템이 아닙니다. 거리와 속도는 추정값이고 놓치는 것이 있을 수 있습니다. 운전 중에는 휴대폰을 사용하지 마세요.
+자주 묻는 질문
+코드가 바뀌나요?|아니요. PC에서 바꾸기 전까지 그대로입니다.
+네트워크가 연결을 차단했다고 나옵니다.|일부 모바일 네트워크는 직접 연결을 허용하지 않습니다. 다른 네트워크나 같은 Wi-Fi를 사용해 보세요.
+iPhone 버전이 있나요?|아직 없습니다.
+소스에서 실행
+Python 3.12가 필요합니다. 최신 릴리스에서 `models.zip`을 받아 `server/`에 압축을 풉니다. Android 앱, 테스트, 모든 옵션은 기술 가이드(영어)에 설명되어 있습니다.
+라이선스와 출처
+PhoneToPC는 GNU AGPL-3.0 라이선스의 자유 소프트웨어입니다. 사용, 수정, 공유할 수 있으며, 수정한 버전을 공개하면 그 소스 코드도 공개해야 합니다. 다른 사람이 만든 모델, 라이브러리, 이미지:
+@ar|العربية|ar
+هاتفك يصوّر وحاسوبك يفكّر، وتعود النتيجة إلى شاشة الهاتف خلال عُشر ثانية تقريبًا.
+يرسل PhoneToPC صورة كاميرا هاتف أندرويد إلى حاسوبك الذي يعمل بنظام ويندوز. يجد الحاسوب المركبات والأشخاص والحيوانات، ويقرأ لوحات السيارات وإشارات المرور، ويرسم كل ذلك مباشرة على شاشة الهاتف. البرنامج مجاني ومفتوح المصدر.
+تنزيل لنظام Windows
+تنزيل لنظام Android
+شاهده وهو يعمل
+ينبّهك مبكرًا|يتحول الإطار إلى الأحمر عندما يكون شخص أو شيء قريبًا أمامك.
+يقرأ لوحات السيارات|تركيا و41 دولة أوروبية. تُحفظ كل لوحة على حاسوبك.
+يقرأ إشارات المرور|إشارات تركيا وأوروبا والولايات المتحدة، مع حد السرعة الحالي.
+يتابع الحشود|لكل شخص إطار خاص به يبقى عليه.
+يكتشف الحيوانات|عشرة أنواع، من القطط والكلاب إلى الخيول والأبقار والدببة.
+يعرض ما يفعله|تعرض نافذة الحاسوب الأعداد والسرعة والتأخير مباشرة.
+ماذا يفعل
+المركبات والأشخاص والحيوانات|سيارات وحافلات وشاحنات ودراجات نارية وهوائية وأشخاص وحيوانات. تبقى الإطارات في مكانها حتى لو اهتز الهاتف.
+المسافة والسرعة|تقدير لكل مركبة، وهل هي متحركة أم متوقفة.
+التحذيرات|عند اقتراب سيارة أكثر من اللازم أو عند فرملتها، وعند وجود شخص أو حيوان أمامك.
+تحليل الأشخاص|خطوط الجسم وحدود الوجه واليدان، وما يحمله الشخص وما يرتديه. لا يتعرف على هوية أحد.
+إشارات الضوء والطائرات|أحمر أو أصفر أو أخضر، وطائرة أو مروحية.
+الوضع الليلي|ضوء أكثر في الظلام وصورة أوضح.
+الفيديو|يسجل بدقة 1080p في المعرض مع الإطارات.
+يعمل خارج المنزل|وعبر بيانات الهاتف أيضًا. تكتب الرمز مرة واحدة، ثم يتصل تلقائيًا.
+استهلاك قليل للبيانات|نحو 0.3 غيغابايت في الساعة لمشهد ثابت، ومن 0.6 إلى 0.8 غيغابايت في الشارع.
+يطفئ الحاسوب|من هاتفك، بكلمة مرور تحددها على الحاسوب.
+كيف يعمل
+يرسل الهاتف فيديو مضغوطًا إلى حاسوبك مباشرة. تشغّل بطاقة الرسومات في الحاسوب نماذج الذكاء الاصطناعي وتعيد المواقع والأسماء فقط، ثم يرسم الهاتف الإطارات على الصورة الحية.
+التثبيت
+على الحاسوب
+نزّل `PhoneToPC-Setup.exe` وافتحه ثم اضغط Install. لا حاجة إلى صلاحيات المسؤول.
+إذا أظهر Windows تحذيرًا فاختر «مزيد من المعلومات» ثم «التشغيل على أي حال». لا يحمل الملف شهادة مدفوعة.
+افتح PhoneToPC وسيعرض رمزًا من 8 خانات.
+على الهاتف
+نزّل `PhoneToPC.apk` وافتحه. إذا سألك أندرويد فاسمح بالتثبيت.
+اسمح باستخدام الكاميرا. الموقع اختياري ويجعل السرعات أدق.
+اكتب الرمز الظاهر على الحاسوب واتصل. تفعل ذلك مرة واحدة فقط.
+المتطلبات
+الحاسوب|Windows 10 أو 11، إصدار 64 بت
+بطاقة الرسومات|تدعم DirectX 12 لصورة سلسة، وبدونها يكون أبطأ
+الهاتف|Android 8 أو أحدث
+الشبكة|شبكة Wi-Fi نفسها، أو الإنترنت على الجهازين
+الخصوصية والسلامة
+ينتقل الفيديو من هاتفك إلى حاسوبك مباشرة، مشفّرًا بمعيار AES-256. لا حساب ولا خادم فيديو.
+ليجد الجهازان بعضهما يتبادلان رسالة قصيرة مشفرة عبر ntfy.sh ويسألان خادم STUN عامًا عن عنوانيهما.
+تبقى اللوحات على حاسوبك. وهي بيانات شخصية، فالتزم بقانون بلدك. يمكنك جعلها تُحذف كل 48 ساعة.
+PhoneToPC أداة مساعدة وليس نظام سلامة. المسافات والسرعات تقديرية وقد يفوته شيء. لا تستخدم الهاتف أثناء القيادة.
+أسئلة
+هل يتغير الرمز؟|لا. يبقى كما هو إلى أن تغيّره من الحاسوب.
+يقول إن الشبكة منعت الاتصال.|بعض شبكات الهاتف لا تسمح بالاتصال المباشر. جرّب شبكة أخرى أو شبكة Wi-Fi نفسها.
+هل توجد نسخة للآيفون؟|ليس بعد.
+التشغيل من المصدر
+تحتاج إلى Python 3.12. نزّل `models.zip` من أحدث إصدار وفك ضغطه داخل `server/`. يشرح الدليل التقني (بالإنجليزية) تطبيق أندرويد والاختبارات وكل الخيارات.
+الترخيص والمصادر
+PhoneToPC برنامج حر بترخيص GNU AGPL-3.0. يمكنك استخدامه وتعديله ومشاركته، وإذا نشرت نسخة معدلة فعليك نشر شفرتها المصدرية أيضًا. نماذج ومكتبات وصور من آخرين:

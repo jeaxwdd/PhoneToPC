@@ -1,0 +1,38 @@
+# Build output and logs
+*.log
+*.err
+__pycache__/
+android/.gradle/
+android/.kotlin/
+android/build/
+android/app/build/
+android/local.properties
+installer/build/
+installer/dist/
+installer/out/
+tests/android-jvm/*.jar
+
+# Keys and settings of this PC
+server/paired.json
+server/settings.json
+
+# Models: models.zip of the release
+*.onnx
+*.pt
+
+# Only on this PC
+/site/
+/_scratch/
+/.playwright-mcp/
+/.vscode/
+/WORKLOG.md
+/bus.jpg
+/tests/*.png
+/tests/*.jpg
+/tests/*.txt
+/tests/media/
+/tests/dump_tree.py
+/tests/inspect_ui.py
+/tests/log_scan.py
+/tests/tap.py
+/tests/view_bounds.py

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- What is in the picture right now: four numbers with their names. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:baselineAligned="false"
+    android:orientation="horizontal">
+
+    <LinearLayout style="@style/CountBox">
+        <TextView android:id="@+id/countVehicle" style="@style/CountValue" android:textColor="#FFFFFF" />
+        <TextView style="@style/CountName" android:text="@string/count_vehicle" />
+    </LinearLayout>
+
+    <LinearLayout style="@style/CountBox">
+        <TextView android:id="@+id/countPerson" style="@style/CountValue" android:textColor="#34D399" />
+        <TextView style="@style/CountName" android:text="@string/count_person" />
+    </LinearLayout>
+
+    <LinearLayout style="@style/CountBox">
+        <TextView android:id="@+id/countAnimal" style="@style/CountValue" android:textColor="#FBBF24" />
+        <TextView style="@style/CountName" android:text="@string/count_animal" />
+    </LinearLayout>
+
+    <LinearLayout style="@style/CountBox">
+        <TextView android:id="@+id/countPlate" style="@style/CountValue" android:textColor="#7DD3FC" />
+        <TextView style="@style/CountName" android:text="@string/count_plate" />
+    </LinearLayout>
+</LinearLayout>

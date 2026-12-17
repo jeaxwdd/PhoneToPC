@@ -1,0 +1,31 @@
+# ---------------------------------------------------------------------------
+# PhoneToPC - Ultra-low-latency UDP object detection
+#   Android (CameraX) --Tailscale--> PC (YOLOv8 ONNX) --UDP--> Android (overlay)
+#
+# Install:   py -3.12 -m pip install -r requirements.txt
+# Run:       py -3.12 server.py
+# ---------------------------------------------------------------------------
+
+# Inference / model export. Pick ONE of the two ONNX Runtime builds:
+#   * onnxruntime-directml  -> Windows, uses your GPU (NVIDIA / AMD / Intel)
+#   * onnxruntime-gpu       -> Linux (or Windows) with CUDA
+# onnxruntime (plain CPU build) is used automatically as a fallback.
+onnxruntime-directml>=1.17; sys_platform == "win32"
+onnxruntime-gpu>=1.17; sys_platform != "win32"
+
+# Model download + ONNX export (only needed the first time).
+ultralytics>=8.2.0
+
+# JPEG decoding (uses the PC's full libjpeg-turbo via SIMD) and numpy ops.
+# OpenCV 4.x also bundles libturbojpeg, which PyTurboJPEG picks up automatically.
+# (OpenCV 5 dropped it: the server then falls back to cv2.imdecode, ~0.3 ms at
+# 416x312, which is fine for 60 FPS. Both versions work.)
+opencv-python>=4.9.0
+numpy>=1.24,<3
+
+# Encrypted direct connection (pairing.py).
+cryptography>=42
+PyTurboJPEG>=1.7.4
+
+# The phone's video (video.py). Without it the phone sends JPEGs, about six times the data.
+av>=19

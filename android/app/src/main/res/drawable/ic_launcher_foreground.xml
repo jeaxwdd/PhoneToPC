@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Detection box corners around a camera dot, on the photo (mipmap ic_launcher). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M36,46v-10h10M62,36h10v10M72,62v10h-10M46,72h-10v-10"
+        android:strokeWidth="4.8"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#34D399"
+        android:pathData="M54,45a9,9 0,1 0,0.01 0z" />
+    <path
+        android:fillColor="#06231C"
+        android:pathData="M54,50a4,4 0,1 0,0.01 0z" />
+</vector>

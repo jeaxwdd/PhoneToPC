@@ -1,0 +1,13 @@
+Traffic signs in PhoneToPC
+
+sign_find.onnx    tinylens/traffic-sign-light-detector-small (Hugging Face), Apache License 2.0
+                  https://www.apache.org/licenses/LICENSE-2.0
+                  Changed: ONNX opset 19 instead of 20, so that DirectML can run it. Same weights.
+sign_read.onnx    trained for PhoneToPC (tools/sign_training) on sign photos published by Panoramax
+                  (https://panoramax.fr), Etalab 2.0 / CC BY-SA 4.0, and on drawings.
+*.png             Changed (resized, some combined or recoloured) from drawings on Wikimedia Commons:
+                  "Turkey road sign ..." by Gigillo83, Jelican9, Kingwarnen, มองโกเลีย๔๔,
+                  Fry1989 and Kurmanbek, CC BY-SA 4.0 (a few CC0 or public domain),
+                  https://creativecommons.org/licenses/by-sa/4.0/ - these pictures stay under that licence;
+                  "MUTCD ..." (Federal Highway Administration), public domain.
+                  Speed limit signs were drawn for PhoneToPC.

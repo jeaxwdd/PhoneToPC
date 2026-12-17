@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Phone held sideways: the picture fills the screen, also under the system bars, which
+  are hidden. Only a small status pill and round buttons lie on it (same ids as
+  layout/activity_main.xml). Their sizes are in dp: a large system font must not let
+  them cover the road.
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rootLayout"
+    android:defaultFocusHighlightEnabled="false"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/black">
+
+    <com.phonetopc.stream.CameraSurfaceHost
+        android:id="@+id/cameraHost"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <androidx.camera.view.PreviewView
+            android:id="@+id/previewView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:implementationMode="compatible"
+            app:scaleType="fillCenter" />
+
+        <com.phonetopc.stream.OverlayView
+            android:id="@+id/overlayView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+    </com.phonetopc.stream.CameraSurfaceHost>
+
+    <FrameLayout
+        android:id="@+id/insetLayer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:id="@+id/hudCard"
+            android:defaultFocusHighlightEnabled="false"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="top|start"
+            android:layout_margin="8dp"
+            android:background="@drawable/hud_card"
+            android:orientation="vertical"
+            android:paddingHorizontal="10dp">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="28dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <View android:id="@+id/statusDot" style="@style/HudDot" />
+
+                <TextView
+                    android:id="@+id/statusTitle"
+                    style="@style/HudTitle"
+                    android:text="@string/hud_disconnected" />
+
+                <TextView android:id="@+id/metricDetect" style="@style/HudMetric" />
+
+                <TextView android:id="@+id/metricLatency" style="@style/HudMetric" />
+
+                <TextView
+                    android:id="@+id/metricSpeed"
+                    style="@style/HudMetric"
+                    android:textColor="#34D399" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/statusText"
+                style="@style/HudDetail"
+                android:layout_width="wrap_content"
+                android:maxWidth="230dp"
+                android:paddingBottom="6dp" />
+
+            <include
+                android:id="@+id/counts"
+                layout="@layout/counts"
+                android:layout_width="230dp"
+                android:layout_height="wrap_content"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/detailText"
+                style="@style/HudDetail"
+                android:layout_width="wrap_content"
+                android:layout_marginVertical="6dp"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/topButtons"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="top|end"
+            android:layout_margin="4dp"
+            android:orientation="vertical">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/settingsButton"
+                style="@style/RoundButton"
+                android:contentDescription="@string/button_settings"
+                app:icon="@drawable/ic_settings" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/rotateButton"
+                style="@style/RoundButton"
+                android:contentDescription="@string/orient_portrait"
+                app:icon="@drawable/ic_rotate" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/gpsButton"
+                style="@style/RoundButton"
+                android:contentDescription="@string/button_gps"
+                app:icon="@drawable/ic_gps" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/walkButton"
+                style="@style/RoundButton"
+                android:contentDescription="@string/button_walk"
+                app:icon="@drawable/ic_walk" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/peopleButton"
+                style="@style/RoundButton"
+                android:contentDescription="@string/people_title"
+                app:icon="@drawable/ic_people" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/recordButton"
+                style="@style/RoundButton"
+                android:contentDescription="@string/video_start"
+                app:icon="@drawable/ic_record"
+                app:iconTint="@null" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/nextMediaButton"
+                style="@style/RoundButton"
+                android:contentDescription="@string/button_next_media"
+                android:visibility="gone"
+                app:icon="@drawable/ic_next" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/disconnectButton"
+                style="@style/RoundButton"
+                android:contentDescription="@string/button_disconnect"
+                app:icon="@drawable/ic_power" />
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/nightButton"
+            style="@style/RoundButton"
+            android:layout_gravity="bottom|start"
+            android:layout_margin="4dp"
+            android:contentDescription="@string/night_title"
+            app:icon="@drawable/ic_night" />
+
+        <TextView
+            android:id="@+id/recordTime"
+            style="@style/RecordTime"
+            android:visibility="gone" />
+
+        <!-- Only visible while the controls are hidden: a tap anywhere restores them. -->
+        <TextView
+            android:id="@+id/hiddenHint"
+            style="@style/HudHint"
+            android:visibility="gone" />
+    </FrameLayout>
+
+    <include
+        android:id="@+id/setup"
+        layout="@layout/setup_panel"
+        android:visibility="gone" />
+</FrameLayout>
