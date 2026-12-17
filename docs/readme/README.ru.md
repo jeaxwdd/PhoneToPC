@@ -13,6 +13,9 @@
 
 PhoneToPC отправляет изображение с камеры телефона Android на ваш компьютер с Windows. Компьютер находит машины, людей и животных, читает номера и дорожные знаки и рисует всё это на телефоне в реальном времени. Программа бесплатная, с открытым исходным кодом.
 
+> [!IMPORTANT]
+> **Нужны оба приложения.** Установите PhoneToPC на компьютер с Windows и на телефон Android, затем соедините их кодом, который показывает компьютер. Одно без другого не работает.
+
 <p align="center">
   <a href="https://github.com/jeaxwdd/PhoneToPC/releases/latest/download/PhoneToPC-Setup.exe"><img alt="Скачать для Windows" height="46" src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20%D0%B4%D0%BB%D1%8F%20Windows-0078d4?style=for-the-badge"></a>
   <a href="https://github.com/jeaxwdd/PhoneToPC/releases/latest/download/PhoneToPC.apk"><img alt="Скачать для Android" height="46" src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20%D0%B4%D0%BB%D1%8F%20Android-0f9d58?style=for-the-badge&logo=android&logoColor=white"></a>

@@ -13,6 +13,9 @@
 
 PhoneToPC は、Android スマホのカメラ映像を Windows PC に送ります。PC が車、人、動物を見つけ、ナンバープレートと道路標識を読み取り、すべてをスマホの画面にリアルタイムで描きます。無料のオープンソースです。
 
+> [!IMPORTANT]
+> **両方のアプリが必要です。** PhoneToPC を Windows PC と Android スマホの両方にインストールし、PC に表示されるコードで接続してください。片方だけでは動きません。
+
 <p align="center">
   <a href="https://github.com/jeaxwdd/PhoneToPC/releases/latest/download/PhoneToPC-Setup.exe"><img alt="Windows 版をダウンロード" height="46" src="https://img.shields.io/badge/Windows%20%E7%89%88%E3%82%92%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-0078d4?style=for-the-badge"></a>
   <a href="https://github.com/jeaxwdd/PhoneToPC/releases/latest/download/PhoneToPC.apk"><img alt="Android 版をダウンロード" height="46" src="https://img.shields.io/badge/Android%20%E7%89%88%E3%82%92%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-0f9d58?style=for-the-badge&logo=android&logoColor=white"></a>

@@ -13,6 +13,9 @@
 
 PhoneToPC sends the camera picture of an Android phone to your Windows PC. The PC finds vehicles, people and animals, reads number plates and road signs, and draws all of it on the phone, live. It is free and open source.
 
+> [!IMPORTANT]
+> **You need both apps.** Install PhoneToPC on your Windows PC and on your Android phone, then connect them with the code the PC shows. One without the other does nothing.
+
 <p align="center">
   <a href="https://github.com/jeaxwdd/PhoneToPC/releases/latest/download/PhoneToPC-Setup.exe"><img alt="Download for Windows" height="46" src="https://img.shields.io/badge/Download%20for%20Windows-0078d4?style=for-the-badge"></a>
   <a href="https://github.com/jeaxwdd/PhoneToPC/releases/latest/download/PhoneToPC.apk"><img alt="Download for Android" height="46" src="https://img.shields.io/badge/Download%20for%20Android-0f9d58?style=for-the-badge&logo=android&logoColor=white"></a>

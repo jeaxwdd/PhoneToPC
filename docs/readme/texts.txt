@@ -1,6 +1,7 @@
 @en|English|en
 Your phone films. Your PC thinks. The answer is back on the phone's screen in about a tenth of a second.
 PhoneToPC sends the camera picture of an Android phone to your Windows PC. The PC finds vehicles, people and animals, reads number plates and road signs, and draws all of it on the phone, live. It is free and open source.
+You need both apps.|Install PhoneToPC on your Windows PC and on your Android phone, then connect them with the code the PC shows. One without the other does nothing.
 Download for Windows
 Download for Android
 See it work
@@ -53,6 +54,7 @@ PhoneToPC is free software under the GNU AGPL-3.0. You may use, change and share
 @tr|Türkçe|tr
 Telefonun çeker, bilgisayarın düşünür. Sonuç yaklaşık saniyenin onda birinde telefonun ekranında.
 PhoneToPC, Android telefonunun kamera görüntüsünü Windows bilgisayarına gönderir. Bilgisayar araçları, insanları ve hayvanları bulur, plakaları ve trafik levhalarını okur ve hepsini canlı olarak telefonun ekranına çizer. Ücretsiz ve açık kaynaktır.
+İki uygulama da gerekli.|PhoneToPC'yi hem Windows bilgisayarına hem Android telefonuna kur, sonra bilgisayarın gösterdiği kodla ikisini birbirine bağla. Biri olmadan diğeri çalışmaz.
 Windows için indir
 Android için indir
 Nasıl görünüyor
@@ -105,6 +107,7 @@ PhoneToPC, GNU AGPL-3.0 lisanslı özgür yazılımdır. Kullanabilir, değişti
 @de|Deutsch|de
 Dein Handy filmt, dein PC denkt. Das Ergebnis ist nach etwa einer Zehntelsekunde auf dem Handy.
 PhoneToPC schickt das Kamerabild eines Android-Handys an deinen Windows-PC. Der PC findet Fahrzeuge, Menschen und Tiere, liest Kennzeichen und Verkehrsschilder und zeichnet alles live auf das Handy. Kostenlos und quelloffen.
+Du brauchst beide Apps.|Installiere PhoneToPC auf deinem Windows-PC und auf deinem Android-Handy und verbinde sie mit dem Code, den der PC zeigt. Eine allein funktioniert nicht.
 Für Windows laden
 Für Android laden
 So sieht es aus
@@ -157,6 +160,7 @@ PhoneToPC ist freie Software unter der GNU AGPL-3.0. Du darfst es nutzen, änder
 @fr|Français|fr
 Ton téléphone filme, ton PC réfléchit. Le résultat s'affiche sur le téléphone en un dixième de seconde environ.
 PhoneToPC envoie l'image de la caméra d'un téléphone Android à ton PC Windows. Le PC repère les véhicules, les personnes et les animaux, lit les plaques et les panneaux, et dessine le tout en direct sur le téléphone. Gratuit et open source.
+Il te faut les deux applications.|Installe PhoneToPC sur ton PC Windows et sur ton téléphone Android, puis relie-les avec le code affiché par le PC. L'une sans l'autre ne fonctionne pas.
 Télécharger pour Windows
 Télécharger pour Android
 En images
@@ -209,6 +213,7 @@ PhoneToPC est un logiciel libre sous licence GNU AGPL-3.0. Tu peux l'utiliser, l
 @es|Español|es
 Tu teléfono graba, tu PC piensa. El resultado vuelve a la pantalla del teléfono en una décima de segundo aproximadamente.
 PhoneToPC envía la imagen de la cámara de un teléfono Android a tu PC con Windows. El PC encuentra vehículos, personas y animales, lee matrículas y señales de tráfico, y lo dibuja todo en directo en el teléfono. Es gratis y de código abierto.
+Necesitas las dos aplicaciones.|Instala PhoneToPC en tu PC con Windows y en tu teléfono Android, y conéctalos con el código que muestra el PC. Una sin la otra no funciona.
 Descargar para Windows
 Descargar para Android
 Míralo en acción
@@ -261,6 +266,7 @@ PhoneToPC es software libre con licencia GNU AGPL-3.0. Puedes usarlo, modificarl
 @pt|Português|pt
 Seu celular filma, seu PC pensa. O resultado volta à tela do celular em cerca de um décimo de segundo.
 O PhoneToPC envia a imagem da câmera de um celular Android para o seu PC com Windows. O PC encontra veículos, pessoas e animais, lê placas de carros e placas de trânsito, e desenha tudo ao vivo no celular. É gratuito e de código aberto.
+Você precisa dos dois aplicativos.|Instale o PhoneToPC no PC com Windows e no celular Android e conecte os dois com o código que o PC mostra. Um não funciona sem o outro.
 Baixar para Windows
 Baixar para Android
 Veja funcionando
@@ -313,6 +319,7 @@ O PhoneToPC é software livre sob a licença GNU AGPL-3.0. Você pode usar, alte
 @it|Italiano|it
 Il telefono riprende, il PC pensa. Il risultato torna sullo schermo del telefono in circa un decimo di secondo.
 PhoneToPC invia l'immagine della fotocamera di un telefono Android al tuo PC Windows. Il PC trova veicoli, persone e animali, legge targhe e cartelli stradali e disegna tutto dal vivo sul telefono. È gratuito e open source.
+Servono entrambe le app.|Installa PhoneToPC sul PC Windows e sul telefono Android, poi collegali con il codice mostrato dal PC. Una senza l'altra non funziona.
 Scarica per Windows
 Scarica per Android
 Guardalo in azione
@@ -365,6 +372,7 @@ PhoneToPC è software libero con licenza GNU AGPL-3.0. Puoi usarlo, modificarlo 
 @ru|Русский|ru
 Телефон снимает, компьютер думает. Результат появляется на экране телефона примерно за десятую долю секунды.
 PhoneToPC отправляет изображение с камеры телефона Android на ваш компьютер с Windows. Компьютер находит машины, людей и животных, читает номера и дорожные знаки и рисует всё это на телефоне в реальном времени. Программа бесплатная, с открытым исходным кодом.
+Нужны оба приложения.|Установите PhoneToPC на компьютер с Windows и на телефон Android, затем соедините их кодом, который показывает компьютер. Одно без другого не работает.
 Скачать для Windows
 Скачать для Android
 Как это выглядит
@@ -417,6 +425,7 @@ PhoneToPC — свободная программа под лицензией GN
 @zh|简体中文|zh
 手机负责拍摄，电脑负责分析，约十分之一秒后结果就回到手机屏幕上。
 PhoneToPC 把安卓手机的摄像头画面发送到你的 Windows 电脑。电脑会找出车辆、行人和动物，识别车牌和交通标志，并实时画在手机屏幕上。免费且开源。
+两个应用都需要安装。|请在 Windows 电脑和安卓手机上都安装 PhoneToPC，然后用电脑显示的代码连接两者。只装其中一个无法使用。
 下载 Windows 版
 下载 Android 版
 实际效果
@@ -469,6 +478,7 @@ PhoneToPC 是采用 GNU AGPL-3.0 许可证的自由软件。你可以使用、�
 @ja|日本語|ja
 スマホが撮影し、PC が考えます。結果は約 0.1 秒でスマホの画面に戻ります。
 PhoneToPC は、Android スマホのカメラ映像を Windows PC に送ります。PC が車、人、動物を見つけ、ナンバープレートと道路標識を読み取り、すべてをスマホの画面にリアルタイムで描きます。無料のオープンソースです。
+両方のアプリが必要です。|PhoneToPC を Windows PC と Android スマホの両方にインストールし、PC に表示されるコードで接続してください。片方だけでは動きません。
 Windows 版をダウンロード
 Android 版をダウンロード
 実際の画面
@@ -521,6 +531,7 @@ PhoneToPC は GNU AGPL-3.0 の自由ソフトウェアです。使用、変更�
 @ko|한국어|ko
 휴대폰이 촬영하고 PC가 분석합니다. 결과는 약 0.1초 만에 휴대폰 화면에 나타납니다.
 PhoneToPC는 안드로이드 휴대폰의 카메라 화면을 Windows PC로 보냅니다. PC가 차량, 사람, 동물을 찾고 번호판과 교통 표지판을 읽어 휴대폰 화면에 실시간으로 그립니다. 무료 오픈 소스입니다.
+두 앱이 모두 필요합니다.|Windows PC와 안드로이드 휴대폰에 모두 PhoneToPC를 설치한 다음 PC에 표시된 코드로 연결하세요. 하나만으로는 작동하지 않습니다.
 Windows용 다운로드
 Android용 다운로드
 실제 화면
@@ -573,6 +584,7 @@ PhoneToPC는 GNU AGPL-3.0 라이선스의 자유 소프트웨어입니다. 사�
 @ar|العربية|ar
 هاتفك يصوّر وحاسوبك يفكّر، وتعود النتيجة إلى شاشة الهاتف خلال عُشر ثانية تقريبًا.
 يرسل PhoneToPC صورة كاميرا هاتف أندرويد إلى حاسوبك الذي يعمل بنظام ويندوز. يجد الحاسوب المركبات والأشخاص والحيوانات، ويقرأ لوحات السيارات وإشارات المرور، ويرسم كل ذلك مباشرة على شاشة الهاتف. البرنامج مجاني ومفتوح المصدر.
+تحتاج إلى التطبيقين معًا.|ثبّت PhoneToPC على حاسوب Windows وعلى هاتف Android، ثم اربطهما بالرمز الذي يعرضه الحاسوب. لا يعمل أحدهما دون الآخر.
 تنزيل لنظام Windows
 تنزيل لنظام Android
 شاهده وهو يعمل

@@ -15,6 +15,9 @@
 
 يرسل PhoneToPC صورة كاميرا هاتف أندرويد إلى حاسوبك الذي يعمل بنظام ويندوز. يجد الحاسوب المركبات والأشخاص والحيوانات، ويقرأ لوحات السيارات وإشارات المرور، ويرسم كل ذلك مباشرة على شاشة الهاتف. البرنامج مجاني ومفتوح المصدر.
 
+> [!IMPORTANT]
+> **تحتاج إلى التطبيقين معًا.** ثبّت PhoneToPC على حاسوب Windows وعلى هاتف Android، ثم اربطهما بالرمز الذي يعرضه الحاسوب. لا يعمل أحدهما دون الآخر.
+
 <p align="center">
   <a href="https://github.com/jeaxwdd/PhoneToPC/releases/latest/download/PhoneToPC-Setup.exe"><img alt="تنزيل لنظام Windows" height="46" src="https://img.shields.io/badge/%D8%AA%D9%86%D8%B2%D9%8A%D9%84%20%D9%84%D9%86%D8%B8%D8%A7%D9%85%20Windows-0078d4?style=flat-square"></a>
   <a href="https://github.com/jeaxwdd/PhoneToPC/releases/latest/download/PhoneToPC.apk"><img alt="تنزيل لنظام Android" height="46" src="https://img.shields.io/badge/%D8%AA%D9%86%D8%B2%D9%8A%D9%84%20%D9%84%D9%86%D8%B8%D8%A7%D9%85%20Android-0f9d58?style=flat-square&logo=android&logoColor=white"></a>

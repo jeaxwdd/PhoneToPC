@@ -13,6 +13,9 @@
 
 PhoneToPC envía la imagen de la cámara de un teléfono Android a tu PC con Windows. El PC encuentra vehículos, personas y animales, lee matrículas y señales de tráfico, y lo dibuja todo en directo en el teléfono. Es gratis y de código abierto.
 
+> [!IMPORTANT]
+> **Necesitas las dos aplicaciones.** Instala PhoneToPC en tu PC con Windows y en tu teléfono Android, y conéctalos con el código que muestra el PC. Una sin la otra no funciona.
+
 <p align="center">
   <a href="https://github.com/jeaxwdd/PhoneToPC/releases/latest/download/PhoneToPC-Setup.exe"><img alt="Descargar para Windows" height="46" src="https://img.shields.io/badge/Descargar%20para%20Windows-0078d4?style=for-the-badge"></a>
   <a href="https://github.com/jeaxwdd/PhoneToPC/releases/latest/download/PhoneToPC.apk"><img alt="Descargar para Android" height="46" src="https://img.shields.io/badge/Descargar%20para%20Android-0f9d58?style=for-the-badge&logo=android&logoColor=white"></a>

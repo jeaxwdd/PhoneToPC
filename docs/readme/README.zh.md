@@ -13,6 +13,9 @@
 
 PhoneToPC 把安卓手机的摄像头画面发送到你的 Windows 电脑。电脑会找出车辆、行人和动物，识别车牌和交通标志，并实时画在手机屏幕上。免费且开源。
 
+> [!IMPORTANT]
+> **两个应用都需要安装。** 请在 Windows 电脑和安卓手机上都安装 PhoneToPC，然后用电脑显示的代码连接两者。只装其中一个无法使用。
+
 <p align="center">
   <a href="https://github.com/jeaxwdd/PhoneToPC/releases/latest/download/PhoneToPC-Setup.exe"><img alt="下载 Windows 版" height="46" src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD%20Windows%20%E7%89%88-0078d4?style=for-the-badge"></a>
   <a href="https://github.com/jeaxwdd/PhoneToPC/releases/latest/download/PhoneToPC.apk"><img alt="下载 Android 版" height="46" src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD%20Android%20%E7%89%88-0f9d58?style=for-the-badge&logo=android&logoColor=white"></a>

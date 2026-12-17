@@ -7,7 +7,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
 REPO = "https://github.com/jeaxwdd/PhoneToPC"
 SHOTS = ("warning", "plate", "signs", "people", "animals", "numbers")
-LINES = 51
+LINES = 52
 
 langs = {}
 for line in (HERE / "texts.txt").read_text(encoding="utf-8").splitlines():
@@ -55,6 +55,8 @@ def page(code):
     if rtl:
         p('<div dir="rtl">\n')
     p(n() + "\n")
+    title, text = two()
+    p(f"> [!IMPORTANT]\n> **{title}** {text}\n")
     win, apk = n(), n()
     p('<p align="center">\n'
       f'  <a href="{files}PhoneToPC-Setup.exe"><img alt="{win}" height="46" src="{badge("", win, "0078d4", "for-the-badge")}"></a>\n'

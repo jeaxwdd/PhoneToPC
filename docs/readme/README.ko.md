@@ -13,6 +13,9 @@
 
 PhoneToPC는 안드로이드 휴대폰의 카메라 화면을 Windows PC로 보냅니다. PC가 차량, 사람, 동물을 찾고 번호판과 교통 표지판을 읽어 휴대폰 화면에 실시간으로 그립니다. 무료 오픈 소스입니다.
 
+> [!IMPORTANT]
+> **두 앱이 모두 필요합니다.** Windows PC와 안드로이드 휴대폰에 모두 PhoneToPC를 설치한 다음 PC에 표시된 코드로 연결하세요. 하나만으로는 작동하지 않습니다.
+
 <p align="center">
   <a href="https://github.com/jeaxwdd/PhoneToPC/releases/latest/download/PhoneToPC-Setup.exe"><img alt="Windows용 다운로드" height="46" src="https://img.shields.io/badge/Windows%EC%9A%A9%20%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-0078d4?style=for-the-badge"></a>
   <a href="https://github.com/jeaxwdd/PhoneToPC/releases/latest/download/PhoneToPC.apk"><img alt="Android용 다운로드" height="46" src="https://img.shields.io/badge/Android%EC%9A%A9%20%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-0f9d58?style=for-the-badge&logo=android&logoColor=white"></a>

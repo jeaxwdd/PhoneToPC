@@ -13,6 +13,9 @@
 
 PhoneToPC, Android telefonunun kamera görüntüsünü Windows bilgisayarına gönderir. Bilgisayar araçları, insanları ve hayvanları bulur, plakaları ve trafik levhalarını okur ve hepsini canlı olarak telefonun ekranına çizer. Ücretsiz ve açık kaynaktır.
 
+> [!IMPORTANT]
+> **İki uygulama da gerekli.** PhoneToPC'yi hem Windows bilgisayarına hem Android telefonuna kur, sonra bilgisayarın gösterdiği kodla ikisini birbirine bağla. Biri olmadan diğeri çalışmaz.
+
 <p align="center">
   <a href="https://github.com/jeaxwdd/PhoneToPC/releases/latest/download/PhoneToPC-Setup.exe"><img alt="Windows için indir" height="46" src="https://img.shields.io/badge/Windows%20i%C3%A7in%20indir-0078d4?style=for-the-badge"></a>
   <a href="https://github.com/jeaxwdd/PhoneToPC/releases/latest/download/PhoneToPC.apk"><img alt="Android için indir" height="46" src="https://img.shields.io/badge/Android%20i%C3%A7in%20indir-0f9d58?style=for-the-badge&logo=android&logoColor=white"></a>
