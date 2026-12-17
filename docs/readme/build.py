@@ -19,11 +19,17 @@ for line in (HERE / "texts.txt").read_text(encoding="utf-8").splitlines():
 
 
 def badge(label, message, colour, style="flat-square", logo=""):
-    if any("\u0600" <= c <= "\u06ff" for c in message):
-        style = "flat-square"                      # "for-the-badge" pulls Arabic letters apart
     part = lambda s: quote(s.replace("-", "--").replace("_", "__"), safe="")
     text = f"{part(label)}-{part(message)}" if label else part(message)
     return f"https://img.shields.io/badge/{text}-{colour}?style={style}" + (f"&logo={logo}&logoColor=white" if logo else "")
+
+
+def arabic(name, text, colour, width):
+    """shields.io pulls Arabic letters apart, so these buttons are our own pictures."""
+    (ROOT / "docs/media" / name).write_text(
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="28" role="img" aria-label="{text}"><rect width="{width}" height="28" fill="#{colour}"/>'
+        f'<text x="{width / 2}" y="19" text-anchor="middle" direction="rtl" fill="#fff" font-family="Segoe UI,Tahoma,Arial,sans-serif" font-size="14" font-weight="700">{text}</text></svg>\n',
+        encoding="utf-8", newline="\n")
 
 
 def page(code):
@@ -37,6 +43,8 @@ def page(code):
     def link(c):
         target = ("README.md" if code == "en" else "../../README.md") if c == "en" else \
                  (f"docs/readme/README.{c}.md" if code == "en" else f"README.{c}.md")
+        if c == "ar":
+            return f'<a href="{target}"><img alt="{langs[c][0]}" src="{media}ar{"-on" if c == code else ""}.svg"></a>'
         return f'<a href="{target}"><img alt="{langs[c][0]}" height="28" src="{badge("", langs[c][0], "10b981" if c == code else "30363d", "for-the-badge")}"></a>'
 
     o = []
@@ -56,11 +64,14 @@ def page(code):
         p('<div dir="rtl">\n')
     p(n() + "\n")
     title, text = two()
-    p(f"> [!IMPORTANT]\n> **{title}** {text}\n")
+    p(("" if rtl else "> [!IMPORTANT]\n") + f"> **{title}** {text}\n")        # GitHub has no such box inside <div dir=rtl>
     win, apk = n(), n()
+    src_win, src_apk = badge("", win, "0078d4", "for-the-badge"), badge("", apk, "0f9d58", "for-the-badge", "android")
+    if rtl:
+        src_win, src_apk = media + "ar-windows.svg", media + "ar-android.svg"
     p('<p align="center">\n'
-      f'  <a href="{files}PhoneToPC-Setup.exe"><img alt="{win}" height="46" src="{badge("", win, "0078d4", "for-the-badge")}"></a>\n'
-      f'  <a href="{files}PhoneToPC.apk"><img alt="{apk}" height="46" src="{badge("", apk, "0f9d58", "for-the-badge", "android")}"></a>\n</p>\n')
+      f'  <a href="{files}PhoneToPC-Setup.exe"><img alt="{win}" height="46" src="{src_win}"></a>\n'
+      f'  <a href="{files}PhoneToPC.apk"><img alt="{apk}" height="46" src="{src_apk}"></a>\n</p>\n')
     p(f'<p align="center"><img src="{media}demo.webp" alt="PhoneToPC" width="100%"></p>\n')
     p(f"## {n()}\n")
     cells = []
@@ -112,6 +123,10 @@ for code, (name, lines) in langs.items():
     assert len(lines) == LINES, f"{code}: {len(lines)} lines instead of {LINES}"
     for i, line in enumerate(lines):
         assert line.count("|") == langs["en"][1][i].count("|"), f"{code}: line {i + 1} has the wrong parts"
+arabic("ar.svg", langs["ar"][0], "30363d", 74)
+arabic("ar-on.svg", langs["ar"][0], "10b981", 74)
+arabic("ar-windows.svg", langs["ar"][1][3], "0078d4", 170)
+arabic("ar-android.svg", langs["ar"][1][4], "0f9d58", 170)
 for code in langs:
     target = ROOT / "README.md" if code == "en" else HERE / f"README.{code}.md"
     target.write_text(page(code), encoding="utf-8", newline="\n")
