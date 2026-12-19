@@ -57,7 +57,8 @@ def page(code):
     p(f'[![Release](https://img.shields.io/github/v/release/jeaxwdd/PhoneToPC?style=flat-square&color=10b981)]({REPO}/releases/latest) '
       f'[![Downloads](https://img.shields.io/github/downloads/jeaxwdd/PhoneToPC/total?style=flat-square&color=3b82f6)]({REPO}/releases) '
       f'[![AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-f59e0b?style=flat-square)]({up}LICENSE) '
-      f'![Windows + Android](https://img.shields.io/badge/Windows-Android-6366f1?style=flat-square)\n')
+      f'![Windows + Android](https://img.shields.io/badge/Windows-Android-6366f1?style=flat-square) '
+      f'[![jeaxtech.org](https://img.shields.io/badge/download-jeaxtech.org-8dff6a?style=flat-square)](https://jeaxtech.org/apps/phonetopc)\n')
     p("</div>\n")
     rtl = code == "ar"
     if rtl:
