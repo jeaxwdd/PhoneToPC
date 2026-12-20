@@ -11,8 +11,8 @@ android {
         applicationId = "com.phonetopc.stream"
         minSdk = 26          // CONTROL_AE_TARGET_FPS_RANGE on Camera2Interop needs API 26+
         targetSdk = 36
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 2
+        versionName = "1.1"
     }
 
     buildTypes {

@@ -2,6 +2,7 @@ package com.phonetopc.stream
 
 import android.util.Base64
 import android.util.Log
+import org.json.JSONArray
 import org.json.JSONObject
 import java.io.IOException
 import java.net.DatagramPacket
@@ -10,6 +11,7 @@ import java.net.HttpURLConnection
 import java.net.Inet4Address
 import java.net.InetAddress
 import java.net.InetSocketAddress
+import java.net.NetworkInterface
 import java.net.SocketTimeoutException
 import java.net.URL
 import java.nio.ByteBuffer
@@ -47,6 +49,10 @@ class PcLink(
         private const val TAG = "PcLink"
         const val RELAY = "https://ntfy.sh"
         const val CODE_LENGTH = 8
+        /** The PC never uses I L O 0 1 (pairing.py CODE_CHARS): a code with one of them is mistyped. */
+        const val CODE_CHARS = "ABCDEFGHJKMNPQRSTUVWXYZ23456789"
+
+        fun isValidCode(code: String) = code.length == CODE_LENGTH && code.all { it in CODE_CHARS }
         private val STUN = listOf("stun.l.google.com" to 19302, "stun.cloudflare.com" to 3478)
         private const val COOKIE = 0x2112A442
         private const val SOCKETS = 8
@@ -208,7 +214,8 @@ class PcLink(
             val n = ByteArray(16).also(random::nextBytes)
             inbox.clear()
             post(JSONObject().put("n", hex(n)).put("t", System.currentTimeMillis() / 1000)
-                .put("ip", ip).put("lo", ports.min()).put("hi", ports.max()).put("name", phoneName))
+                .put("ip", ip).put("lo", ports.min()).put("hi", ports.max()).put("name", phoneName)
+                .put("l", lanAddresses(sockets)))
 
             val answer = awaitAnswer(hex(n)) ?: return State.NOT_FOUND
             val pairKey = if (pairing) unhex(answer.getString("k")) else key
@@ -283,6 +290,26 @@ class PcLink(
             s.send(DatagramPacket(out, session.seal(out, 0, out), to))
         } catch (_: IOException) {                         // e.g. no route to one of the LAN candidates
         }
+    }
+
+    /**
+     * [[wifi ip, port], ...] of our sockets. On the same Wi-Fi the PC writes here first, which
+     * lets our packets through its firewall even when the network is marked Public there.
+     */
+    private fun lanAddresses(sockets: List<DatagramSocket>): JSONArray {
+        val out = JSONArray()
+        try {
+            for (nif in NetworkInterface.getNetworkInterfaces()?.toList().orEmpty()) {
+                if (!nif.isUp || nif.isLoopback) continue
+                for (a in nif.inetAddresses.toList()) {
+                    if (a !is Inet4Address || !a.isSiteLocalAddress) continue
+                    for (s in sockets) if (out.length() < 16) out.put(JSONArray().put(a.hostAddress).put(s.localPort))
+                }
+            }
+        } catch (e: Exception) {                           // SocketException, or a vendor ROM's surprise
+            Log.w(TAG, "lan addresses: ${e.message}")
+        }
+        return out
     }
 
     /** (public ip, public ports seen, same port for every destination?) */

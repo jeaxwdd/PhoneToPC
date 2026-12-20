@@ -2,7 +2,7 @@
 [Setup]
 AppId={{6B0B6E1E-5B7C-4C1B-9B0E-2F3B7D1C9A41}
 AppName=PhoneToPC
-AppVersion=1.0
+AppVersion=1.1
 AppPublisher=JeaxTech
 DefaultDirName={autopf}\PhoneToPC
 DisableProgramGroupPage=yes

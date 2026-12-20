@@ -735,7 +735,7 @@ class MainActivity : AppCompatActivity() {
         setup.ipLayout.error = null
         showCodeError(false)
         when {
-            code.isNotEmpty() && code.length != PcLink.CODE_LENGTH -> showCodeError(true)
+            code.isNotEmpty() && !PcLink.isValidCode(code) -> showCodeError(true)
             code.isEmpty() && ip.isNotEmpty() && !isValidIpv4(ip) -> {
                 showAdvanced(true)
                 setup.ipLayout.error = getString(R.string.error_ip_format)

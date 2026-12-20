@@ -172,6 +172,19 @@ def spray_ports(lo, hi):
     return ports
 
 
+def lan_targets(raw, limit=16):
+    """[(ip, port)] from the phone's "l" list: private IPv4 only, anything odd is dropped."""
+    out = []
+    for item in raw if isinstance(raw, list) else []:
+        try:
+            a, p = ipaddress.IPv4Address(item[0]), int(item[1])
+        except (TypeError, ValueError, IndexError, ipaddress.AddressValueError):
+            continue
+        if a.is_private and not (a.is_loopback or a.is_link_local or a.is_unspecified) and 0 < p < 65536:
+            out.append((str(a), p))
+    return list(dict.fromkeys(out))[:limit]
+
+
 class Link:
     def __init__(self, sock, path=PAIRED_PATH, on_event=lambda text: None):
         self.sock = sock
@@ -374,6 +387,7 @@ class Link:
                 ip, lo, hi = str(ipaddress.IPv4Address(msg["ip"])), int(msg["lo"]), int(msg["hi"])
                 if not 0 < lo <= hi < 65536:
                     return
+                lan = lan_targets(msg.get("l"))
         except (KeyError, ValueError, TypeError):
             return
         self._seen = {k: t for k, t in self._seen.items() if now - t < 2 * CLOCK_SLACK_S}
@@ -390,12 +404,14 @@ class Link:
                 except OSError as exc:
                     print(f"[pair] cannot answer the phone: {exc}")
             return
-        threading.Thread(target=self._meet, args=(key, n, ip, lo, hi, str(msg.get("name", ""))[:40]),
+        threading.Thread(target=self._meet, args=(key, n, ip, lo, hi, str(msg.get("name", ""))[:40], lan),
                          name="punch", daemon=True).start()
 
-    def _meet(self, key, n, ip, lo, hi, name):
+    def _meet(self, key, n, ip, lo, hi, name, lan=()):
         public = self.public_address()
-        new_key = os.urandom(32) if key == self._code_key else None
+        if public and public[0] != ip:
+            lan = ()                     # not behind the same router: its LAN is not ours
+        new_key =os.urandom(32) if key == self._code_key else None
         m = os.urandom(16)
         s = Session(new_key or key, n, m, new_key=new_key, name=name)
         answer = {"n": n.hex(), "m": m.hex(), "t": int(time.time()), "pc": socket.gethostname(),
@@ -411,20 +427,34 @@ class Link:
         except OSError as exc:
             print(f"[pair] cannot answer the phone: {exc}")
             return
-        self._punch(s, ip, lo, hi)
+        self._punch(s, ip, lo, hi, lan)
 
-    def _punch(self, s, ip, lo, hi):
-        """Open this side's NAT towards every port the phone may be using."""
-        if not is_public(ip):
+    def _punch(self, s, ip, lo, hi, lan=()):
+        """Open this side's NAT, and Windows Firewall, towards every port the phone may be using.
+
+        lan: the phone's own Wi-Fi addresses. Sending there first is what lets the phone in
+        on the same network even when the firewall blocks unasked-for packets (a network
+        marked Public, or the firewall question answered with Cancel)."""
+        six = self.sock.family == socket.AF_INET6
+        dest = lambda a: "::ffff:" + a if six else a
+        ports = spray_ports(lo, hi) if is_public(ip) else []
+        lan = [(dest(a), p) for a, p in lan]
+        if not ports and not lan:
             return
-        dest = "::ffff:" + ip if self.sock.family == socket.AF_INET6 else ip
-        ports = spray_ports(lo, hi)
         rate = SPRAY_RATE if len(ports) > 1 else 20
-        t0, sent = time.perf_counter(), 0
+        t0, sent, next_lan = time.perf_counter(), 0, 0.0
         while s.addr is None and time.perf_counter() - t0 < PUNCH_S:
-            while sent < (time.perf_counter() - t0) * rate + 1:
+            now = time.perf_counter() - t0
+            if lan and now >= next_lan:
+                next_lan = now + 0.15
+                for a in lan:
+                    try:
+                        self.sock.sendto(s.seal(b""), a)
+                    except OSError:
+                        pass
+            while ports and sent < now * rate + 1:
                 try:
-                    self.sock.sendto(s.seal(b""), (dest, ports[sent % len(ports)]))
+                    self.sock.sendto(s.seal(b""), (dest(ip), ports[sent % len(ports)]))
                 except OSError:
                     pass
                 sent += 1
@@ -510,6 +540,19 @@ if __name__ == "__main__":
     thief.sendto(first, to)                                                   # replay from elsewhere
     assert recv() is None and pc.addr == phone.getsockname()
     assert is_public("::ffff:8.8.8.8") and not is_public("100.64.0.7") and not is_public("::ffff:192.168.1.5")
+    assert lan_targets([["192.168.1.23", 40000], ["10.0.0.5", "41000"], ["8.8.8.8", 1], ["127.0.0.1", 2],
+                        ["169.254.1.1", 3], ["192.168.1.23", 40000], ["x", 1], [None], "junk", ["10.1.1.1", 70000]]) \
+        == [("192.168.1.23", 40000), ("10.0.0.5", 41000)]
+    assert lan_targets(None) == [] and lan_targets("10.0.0.1") == [] and len(lan_targets([["10.0.0.1", i] for i in range(1, 99)])) == 16
+    # Same Wi-Fi behind a strict firewall: the PC must write to the phone's LAN address first.
+    lan_phone = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+    lan_phone.bind(("127.0.0.1", 0)); lan_phone.settimeout(1)
+    s2 = Session(k, os.urandom(16), m, name="lan")
+    threading.Thread(target=link._punch, args=(s2, "192.168.1.9", 5000, 5000, [lan_phone.getsockname()]),
+                     daemon=True).start()
+    wire = lan_phone.recv(999)
+    s2.addr = ("done", 0)                                                     # ends the punch loop
+    assert wire[:4] == MAGIC and wire[4:8] == s2.sid                          # an (empty) sealed punch
     p = spray_ports(62177, 62975)
     assert min(p) == 61777 and max(p) == 63375 and spray_ports(5000, 5000) == [5000]
 

@@ -1682,8 +1682,8 @@ def main():
         from pairing import Link
         link = sock = Link(sock)      # same recvfrom/sendto; encrypted phones + plain LAN/Tailscale
         link.start()
-        print(f"[pair] code for the phone: {link.code[:4]}-{link.code[4:]}  "
-              f"({len(link.phones)} phone(s) already paired)")
+        # the code itself stays on screen only: log.txt is often shared when asking for help
+        print(f"[pair] code ready, see Settings > Connection  ({len(link.phones)} phone(s) already paired)")
 
     # 3) Threads. The tracker turns per-frame detections into moving tracks; the
     # sender streams those tracks at --stream-hz so the phone sees 60/120 Hz motion.
